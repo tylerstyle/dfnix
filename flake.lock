@@ -11,11 +11,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796681532,
-        "narHash": "sha256-J41jS/3ctk1Zkpb+lCyoxyjQ97yZRw2XAfNW6GFVpmI=",
+        "lastModified": 1796733062,
+        "narHash": "sha256-8H1+TPf4MyrjspCByOhVyNaGilK9W7P76J9BivrPoJw=",
         "owner": "tylerstyle",
         "repo": "dfcollect",
-        "rev": "842840eb3a9ea1e9364fffcaad312df330e54358",
+        "rev": "40fe1d2e6125a917326002ee0e06aca25dc2a64d",
         "type": "github"
       },
       "original": {
@@ -27,11 +27,11 @@
     "dfcore": {
       "flake": false,
       "locked": {
-        "lastModified": 1796679955,
-        "narHash": "sha256-/z5B1YFEWZoECWThasMnEvraIFZhoGr01+rGuuzLRPA=",
+        "lastModified": 1796730148,
+        "narHash": "sha256-2kWC6pyXItywEhmZxjm4SEg/aaAb2wUWqhUOsVkpq3w=",
         "owner": "tylerstyle",
         "repo": "dfcore",
-        "rev": "a720f293842999590cb4a48574c9c03d8bfa985b",
+        "rev": "899a66c00a156be71d58b1884c26fbf85fb9a885",
         "type": "github"
       },
       "original": {
@@ -51,11 +51,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796681532,
-        "narHash": "sha256-NiGzwo2pnRJqJmWPN2JPdZUMR8BLEcBnRAQqGV5CzE0=",
+        "lastModified": 1796733062,
+        "narHash": "sha256-J0pjBOVLYZESh/yaZll2sK3payN+p57mliB9whrknqY=",
         "owner": "tylerstyle",
         "repo": "dfdisk",
-        "rev": "213baca8124b7fd3e84ddab3b52686cf345e9728",
+        "rev": "a19956336d97f5aa7da0139e6328ff249c3e02eb",
         "type": "github"
       },
       "original": {
@@ -75,11 +75,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796680458,
-        "narHash": "sha256-6RpQ9osdDvOjn0057MZnUQSOrye3E/tQyDwI2mmApRo=",
+        "lastModified": 1796733026,
+        "narHash": "sha256-MVSdSLC5jvILdcNQRLvLKqzrlPSWDWXwesuinpt+oIs=",
         "owner": "tylerstyle",
         "repo": "dflive",
-        "rev": "47d272926ead1eec5e1ec6798856f27ccef18760",
+        "rev": "ea325509e281b377774729436a25e8d93994fb0a",
         "type": "github"
       },
       "original": {
@@ -99,11 +99,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796680829,
-        "narHash": "sha256-0QCSxYWrIh5rOZdVNHWJ7ODueR/JilUCTf7fR5dij1A=",
+        "lastModified": 1796733062,
+        "narHash": "sha256-pFzghcUI6LBeJiRHGZPKl4X+UYKECQPePV1n+1MqwsY=",
         "owner": "tylerstyle",
         "repo": "dfmount",
-        "rev": "f05b847cfc05d0baf2b361133981514f0d2d8bb4",
+        "rev": "0ec3938bca1b4151410202870e1964d49a82633c",
         "type": "github"
       },
       "original": {
@@ -126,11 +126,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796680785,
-        "narHash": "sha256-xvoGPc8b1qRGt0zIIWF4pcNfeu+mu0G+kdEq8YXRWoA=",
+        "lastModified": 1796734007,
+        "narHash": "sha256-hfdLFg8AEJHkZHouVPpbcqYWqSzN/IP4tG7dOVGJPTc=",
         "owner": "tylerstyle",
         "repo": "dfnet",
-        "rev": "0e2574e294e2696468d176a3d50f6651f55dea4c",
+        "rev": "8e1ac47ce1b4fcb3e8f7ecc071d0b61cbff9dd32",
         "type": "github"
       },
       "original": {
