@@ -75,11 +75,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796733026,
-        "narHash": "sha256-MVSdSLC5jvILdcNQRLvLKqzrlPSWDWXwesuinpt+oIs=",
+        "lastModified": 1797305974,
+        "narHash": "sha256-gsq12aT52N3zVpuyssHpt0hdiVIGLwiNUGOjy1lWjDM=",
         "owner": "tylerstyle",
         "repo": "dflive",
-        "rev": "ea325509e281b377774729436a25e8d93994fb0a",
+        "rev": "89250df1929df898b683d127ea14fd03974c1dde",
         "type": "github"
       },
       "original": {
