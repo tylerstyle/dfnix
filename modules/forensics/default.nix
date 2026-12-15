@@ -301,7 +301,7 @@ in
       gparted                 # Graphical partition editor (`gparted-root`)
       gparted-root            # Starts GParted as root on the session's display
       # Takes the place of gparted's own menu entry, which starts it through pkexec
-      (hiPrio (makeDesktopItem {
+      (lib.hiPrio (makeDesktopItem {
         name = "gparted";
         desktopName = "GParted";
         genericName = "Partition Editor";
